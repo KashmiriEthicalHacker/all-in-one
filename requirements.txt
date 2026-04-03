@@ -1,0 +1,7 @@
+requests
+flask
+colorama
+dnspython
+python-whois
+tqdm
+rich
